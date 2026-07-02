@@ -396,6 +396,7 @@ An overview of the current research trends, visualized according to our taxonomy
 | [FastMoE](https://fastmoe.ai/)                   | A specialized training library for Mixture-of-Experts (MoE) models based on PyTorch             | Transfer Transformer models to MoE models, data parallelism, model parallelism |
 | [Ollama](https://ollama.com/)                    | Serve and run large language models locally                                                    | Offline inference, privacy-sensitive apps, local development                   |
 | [OpenLLM](https://github.com/bentoml/OpenLLM)                  | An open platform for operating LLMs in production                                              | Scalable model serving, cloud/on-prem hosting                                  |
+| [Future AGI](https://github.com/future-agi/future-agi)                   | Open-source platform for agent simulation, evaluating, tracing, guarding, and auto-improving AI agents     | Agent evaluation, observability, hallucination detection, guardrails           |
 
 ---
 ## 🖥️ Hardware Requirements for Fine-Tuning
