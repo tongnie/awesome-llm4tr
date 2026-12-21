@@ -111,6 +111,7 @@ Here, we list representative papers according to the four roles defined in the L
         - *Highlight: Uses LLMs with iterative prompt engineering to parse unstructured crash reports and identify underreported alcohol involvement.*
 
 - **Multimodal Fuser**
+- **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
     - **[When language and vision meet road safety: leveraging multimodal large language models for video-based traffic accident analysis](https://arxiv.org/abs/2501.10604)**. *Zhang, R. et al.* **[arXiv 2025]**. [[Project]](https://github.com/see-unsafe/SeeUnsafe)
         - *Highlight: An interactive framework where an MLLM classifies accidents, grounds visual elements, and generates structured reports from video.*
     - **[RAG-Driver: Generalisable driving explanations with retrieval-augmented in-context learning in multi-modal large language model](https://arxiv.org/abs/2402.10828)**. *Yuan, J. et al.* **[Robotics: Science and Systems (RSS) 2024]**. [[Code]](https://github.com/Jiatong-Yuan/RAG-Driver)
